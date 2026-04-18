@@ -1,7 +1,7 @@
 # SAC Cipher Demo
 
 **John Andres | 1859353**
-AUMAT 395 — Directed Study
+AUMAT 395 - Directed Study
 Professor: Dr. Ha Tran
 
 ---
@@ -19,52 +19,50 @@ Thank you to Rosanna Heise for sharing knowledge on low-level primitive types su
 ## Libraries and Tools Used
 
 ### Python (analysis scripts)
-- [NumPy](https://numpy.org) — array math and pixel manipulation
-- [Matplotlib](https://matplotlib.org) — all plots and figures
-- [Pillow](https://python-pillow.org) — reading and writing image files
-- [SciPy](https://scipy.org) — chi-squared test and Pearson correlation
-- [scikit-image](https://scikit-image.org) — Shannon entropy, MSE, and PSNR metrics
-- [arc4](https://pypi.org/project/arc4) — RC4 cipher implemented in C
-- [cryptography](https://cryptography.io) — AES-128-CTR via OpenSSL
+
+- [NumPy](https://numpy.org) - array math and pixel manipulation
+- [Matplotlib](https://matplotlib.org) - all plots and figures
+- [Pillow](https://python-pillow.org) - reading and writing image files
+- [SciPy](https://scipy.org) - chi-squared test and Pearson correlation
+- [scikit-image](https://scikit-image.org) - Shannon entropy, MSE, and PSNR metrics
+- [arc4](https://pypi.org/project/arc4) - RC4 cipher implemented in C
+- [cryptography](https://cryptography.io) - AES-128-CTR via OpenSSL
 
 ### Web (cipher demo)
-- [Google Fonts](https://fonts.google.com) — Orbitron and Share Tech Mono typefaces
-- Web Crypto API (built into the browser) — AES-CTR encryption and SHA-256 key derivation
-- Canvas API (built into the browser) — image rendering and pixel manipulation
-- File API (built into the browser) — file input and drag-and-drop upload
+
+- [Google Fonts](https://fonts.google.com) - Orbitron and Share Tech Mono typefaces
+- Web Crypto API (built into the browser) - AES-CTR encryption and SHA-256 key derivation
+- Canvas API (built into the browser) - image rendering and pixel manipulation
+- File API (built into the browser) - file input and drag-and-drop upload
 
 ---
 
 ## References
 
 ### Cryptography concepts
-- RC4 stream cipher — https://en.wikipedia.org/wiki/RC4
-- RC4 Drop-256 — https://en.wikipedia.org/wiki/RC4#Fluhrer,_Mantin_and_Shamir_attack
-- AES-CTR block cipher mode — https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation
 
-### Analysis metrics
-- Shannon entropy — https://en.wikipedia.org/wiki/Entropy
-- Chi-squared test — https://en.wikipedia.org/wiki/Chi-squared_test
-- Pearson correlation coefficient — https://en.wikipedia.org/wiki/Pearson_correlation_coefficient
-- MSE and PSNR — https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio
+- RC4 stream cipher - https://en.wikipedia.org/wiki/RC4
+- RC4 Drop-256 - https://en.wikipedia.org/wiki/RC4#Fluhrer,_Mantin_and_Shamir_attack
+- AES-CTR block cipher mode - https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation
 
 ### Library documentation
-- scikit-image metrics — https://scikit-image.org/docs/stable/api/skimage.metrics.html
-- SciPy stats — https://docs.scipy.org/doc/scipy/reference/stats.html
-- cryptography library (AES) — https://cryptography.io/en/latest/hazmat/primitives/symmetric-encryption/
-- Matplotlib API — https://matplotlib.org/stable/api/index.html
-- Python time.perf_counter — https://docs.python.org/3/library/time.html#time.perf_counter
-- MDN Web Docs — SubtleCrypto (Web Crypto API) — https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto
-- MDN Web Docs — Canvas API — https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API
-- MDN Web Docs — File API — https://developer.mozilla.org/en-US/docs/Web/API/File_API
-- MDN Web Docs — requestAnimationFrame — https://developer.mozilla.org/en-US/docs/Web/API/window/requestAnimationFrame
-- W3Schools — general JavaScript, DOM, drag-and-drop, and canvas reference — https://www.w3schools.com
+
+- scikit-image metrics - https://scikit-image.org/docs/stable/api/skimage.metrics.html
+- SciPy stats - https://docs.scipy.org/doc/scipy/reference/stats.html
+- cryptography library (AES) - https://cryptography.io/en/latest/hazmat/primitives/symmetric-encryption/
+- Matplotlib API - https://matplotlib.org/stable/api/index.html
+- Python time.perf_counter - https://docs.python.org/3/library/time.html#time.perf_counter
+- MDN Web Docs - SubtleCrypto (Web Crypto API) - https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto
+- MDN Web Docs - Canvas API - https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API
+- MDN Web Docs - File API - https://developer.mozilla.org/en-US/docs/Web/API/File_API
+- MDN Web Docs - requestAnimationFrame - https://developer.mozilla.org/en-US/docs/Web/API/window/requestAnimationFrame
+- W3Schools - general JavaScript, DOM, drag-and-drop, and canvas reference - https://www.w3schools.com
 
 ---
 
 ## Running the Website
 
-The site uses JavaScript ES modules, which means it **cannot** be opened by double-clicking `index.html` — browsers will block the imports. You need a local server.
+The site uses JavaScript ES modules, which means it **cannot** be opened by double-clicking `index.html` - browsers will block the imports. You need a local server.
 
 The simplest way if you have Python installed:
 
