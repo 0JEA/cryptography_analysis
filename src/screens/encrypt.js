@@ -354,7 +354,7 @@ async function handleDecrypt() {
   hideCompleteBanner(); lastCompletedOp = null; stopAnimation(); clearInterval(statsIntervalId)
   if (appStatus === 'ready') await prepareUploadDecrypt()
   encryptMode = 'decrypt'; currentIndex = startIndex; appStatus = 'decrypting'
-  const decryptStartImage = cloneImageData(originalImageData)
+  const decryptStartImage = cloneImageData(encryptedBlocks.size > 0 ? workingImageData : originalImageData)
   if (encryptedBlocks.size === 0) {
     const encryptState = seekRC4(DEMO_KEY, startIndex * 3)
     processBatch(decryptStartImage, encryptState, startIndex, totalPixels - startIndex, totalPixels)
@@ -374,7 +374,7 @@ function handleReset() {
 
 function handleSpeedChange() {
   pixelsPerFrame = Number(speedSlider.value)
-  speedValueEl.textContent = pixelsPerFrame >= 2000 ? 'FAST' : pixelsPerFrame >= 500 ? 'MED' : 'SLOW'
+  speedValueEl.textContent = pixelsPerFrame >= 4000 ? 'FAST' : pixelsPerFrame >= 1000 ? 'MED' : 'SLOW'
 }
 
 function saveCanvas(canvas, filename) {
