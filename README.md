@@ -1,8 +1,8 @@
 # SAC Cipher Demo
 
 **John Andres | 1859353**
-AUMAT 395 - Directed Study
-Professor: Dr. Ha Tran
+**AUMAT 395 - Directed Study**
+**Professor: Dr. Ha Tran**
 
 ---
 
