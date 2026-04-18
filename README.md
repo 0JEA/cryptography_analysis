@@ -39,11 +39,11 @@ Thank you to Rosanna Heise for sharing knowledge on low-level primitive types su
 
 ### Cryptography concepts
 - RC4 stream cipher — https://en.wikipedia.org/wiki/RC4
-- RC4 Drop-256 (why we discard the first 256 bytes) — https://en.wikipedia.org/wiki/RC4#Fluhrer,_Mantin_and_Shamir_attack
-- AES-CTR block cipher mode — https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation#Counter_(CTR)
+- RC4 Drop-256 — https://en.wikipedia.org/wiki/RC4#Fluhrer,_Mantin_and_Shamir_attack
+- AES-CTR block cipher mode — https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation
 
 ### Analysis metrics
-- Shannon entropy — https://en.wikipedia.org/wiki/Entropy_(information_theory)
+- Shannon entropy — https://en.wikipedia.org/wiki/Entropy
 - Chi-squared test — https://en.wikipedia.org/wiki/Chi-squared_test
 - Pearson correlation coefficient — https://en.wikipedia.org/wiki/Pearson_correlation_coefficient
 - MSE and PSNR — https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio
