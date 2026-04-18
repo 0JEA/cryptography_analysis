@@ -1,0 +1,7 @@
+numpy
+matplotlib
+scipy
+Pillow
+arc4
+cryptography
+scikit-image
